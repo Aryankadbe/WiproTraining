@@ -1,0 +1,1 @@
+brand = input("Enter your coldink name either")

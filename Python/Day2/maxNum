@@ -1,0 +1,16 @@
+n1=int(input("Enter number 1:"))
+n2=int(input("Enter number 2:"))
+n3=int(input("Enter number 3:"))
+n4=int(input("Enter number 4:"))
+
+if n1>n2 and n1>n3 and n1>n4:
+    print("N1 is Maximum")
+
+if n2>n1 and n2>n3 and n2>n4:
+    print("N2 is Maximum")
+
+if n3>n1 and n3>n2 and n3>n4:
+    print("N3 is Maximum")
+
+if n4>n1 and n4>n2 and n4>n3:
+    print("N4 is Maximum")
